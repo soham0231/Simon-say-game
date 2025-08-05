@@ -1,0 +1,38 @@
+body{
+    text-align: center;
+}
+.btn-container{
+    display: flex;
+    justify-content: center;
+}
+.btn{
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 8px solid black;
+    margin: 20px;
+}
+
+
+.red{
+    background-color: #D85676
+}
+
+.teal{
+   background-color: #4A93A4;
+}
+  
+.orange{
+  
+    background-color: orange;
+}
+.blue{
+ background-color: #7C8CF8;
+}
+.flash{
+    background-color: white;
+}
+.flash2{
+    background-color:pink;
+    border-color:skyblue
+}
